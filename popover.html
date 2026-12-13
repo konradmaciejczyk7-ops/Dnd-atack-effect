@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Efekty bossów</title>
+<style>
+  body { margin: 0; padding: 12px; font: 13px/1.45 system-ui, sans-serif; color: #e8e8f0; }
+  h2 { font-size: 13px; font-weight: 600; margin: 14px 0 6px; color: #e0b84a; }
+  h2:first-child { margin-top: 0; }
+  button { width: 100%; text-align: left; margin: 3px 0; padding: 6px 8px; border-radius: 6px; border: 1px solid #44445a; background: #2a2a3a; color: inherit; font: inherit; cursor: pointer; }
+  button:hover { background: #343448; }
+  button.on { border-color: #e0b84a; background: #3a3320; }
+  label { display: block; }
+  .row { display: flex; align-items: center; gap: 8px; }
+  input[type=range] { flex: 1; }
+  .muted { color: #9a9ab0; font-size: 12px; }
+  #gm { display: none; }
+  #players { margin: 4px 0 0 18px; }
+</style>
+</head>
+<body>
+  <h2>Moje ustawienia</h2>
+  <label><input type="checkbox" id="reduce"> Słabsze efekty ruchu (uderzenie, rybie oko, falowanie)</label>
+
+  <div id="gm">
+    <h2>Komu</h2>
+    <label><input type="checkbox" id="all"> Wszyscy w pokoju</label>
+    <div id="players"></div>
+
+    <h2>Siła</h2>
+    <div class="row"><input type="range" id="strength" min="0.2" max="2" step="0.1"><span id="strengthVal"></span></div>
+
+    <h2>Uderzenie (1,3 s)</h2>
+    <button id="impactToken">Na zaznaczonym tokenie</button>
+    <button id="impactScreen">Na środku ekranu</button>
+    <div class="muted">Albo prawy przycisk na tokenie → „Efekt: uderzenie”.</div>
+
+    <h2>Efekty ciągłe</h2>
+    <div id="toggles"></div>
+    <button id="off">Wyłącz wszystkie efekty ciągłe</button>
+  </div>
+  <script type="module" src="/src/popover.ts"></script>
+</body>
+</html>

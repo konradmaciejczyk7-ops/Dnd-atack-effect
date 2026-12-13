@@ -1,0 +1,15 @@
+{
+  "name": "Efekty bossów",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "author": "Konrad",
+  "description": "Efekty ekranu na mapie 2D (uderzenie, rybie oko, winieta, falowanie) dla wybranych graczy.",
+  "background_url": "/background.html",
+  "action": {
+    "title": "Efekty bossów",
+    "icon": "/icon.svg",
+    "popover": "/popover.html",
+    "width": 340,
+    "height": 520
+  }
+}
