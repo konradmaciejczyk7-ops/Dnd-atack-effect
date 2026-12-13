@@ -37,4 +37,4 @@ Serwer: `http://localhost:5175`. W Owlbear: Profile -> Extensions -> Add Custom 
 
 Workflow `.github/workflows/deploy.yml` buduje rozszerzenie po kazdym pushu na `main`.
 W ustawieniach repozytorium: Pages -> Source: GitHub Actions. Manifest:
-`https://konradmaciejczyk7-ops.github.io/dnd-atack-effect/manifest.json`
+`https://konradmaciejczyk7-ops.github.io/Dnd-atack-effect/manifest.json`
